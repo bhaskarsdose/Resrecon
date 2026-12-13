@@ -18,10 +18,9 @@ if not key_path or not os.path.isfile(key_path):
     sys.exit("Set GOOGLE_APPLICATION_CREDENTIALS to the path of your Firebase service-account key file.")
 cred = credentials.Certificate(key_path)
 
-# Initialize the app with a None auth variable, limiting the server's access
+# Admin credentials bypass the database rules, which deny all public access
 firebase_admin.initialize_app(cred, {
-    'databaseURL': 'https://uist-d09df-default-rtdb.firebaseio.com/',
-    'databaseAuthVariableOverride': None
+    'databaseURL': 'https://uist-d09df-default-rtdb.firebaseio.com/'
 })
 
 ref = db.reference('/')
