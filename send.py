@@ -153,62 +153,62 @@ def my_callback(device, data_ptr, n_fingers, timestamp, frame):
     sizeL1 = -1
     sizeL2 = -1
     for i in range(n_fingers):
-        if (arrX[i]>=s["TOP"]["ix"]["x1"] and arrX[i]<=s["TOP"]["ix"]["x2"]) and (arrY[i]>=s["TOP"]["ix"]["y1"] and s["TOP"]["ix"]["y2"]): #TOP 
+        if (arrX[i]>=s["TOP"]["ix"]["x1"] and arrX[i]<=s["TOP"]["ix"]["x2"]) and (arrY[i]>=s["TOP"]["ix"]["y1"] and arrY[i]<=s["TOP"]["ix"]["y2"]): #TOP 
             face = "TOP"
             sizeL1 =  data_ptr[i].size 
             for j in range(n_fingers):
                 if(j!=i):
-                    if (arrX[j]>=s["TOP"]["pa"]["x1"] and s["TOP"]["pa"]["x2"]) and (s["TOP"]["pa"]["y1"] and s["TOP"]["pa"]["y2"]): #TOPPASS 
+                    if (arrX[j]>=s["TOP"]["pa"]["x1"] and arrX[j]<=s["TOP"]["pa"]["x2"]) and (arrY[j]>=s["TOP"]["pa"]["y1"] and arrY[j]<=s["TOP"]["pa"]["y2"]): #TOPPASS 
                         sizeL2 = data_ptr[j].size         
-                    if (arrX[j]>=s["TOP"]["id"]["x1"] and s["TOP"]["id"]["x2"]) and (s["TOP"]["id"]["y1"] and s["TOP"]["id"]["y2"]): #TOPIDENTITY
+                    if (arrX[j]>=s["TOP"]["id"]["x1"] and arrX[j]<=s["TOP"]["id"]["x2"]) and (arrY[j]>=s["TOP"]["id"]["y1"] and arrY[j]<=s["TOP"]["id"]["y2"]): #TOPIDENTITY
                         # if(data_ptr[j].size >=SOMETHING and data_ptr[j].size <=SOMETHING):
                         moduleL1 = "slider" 
                         moduleL2 = "slider"
         
-        if (arrX[i]>=s["FRONT"]["ix"]["x1"] and arrX[i]<=s["FRONT"]["ix"]["x2"]) and (arrY[i]>=s["FRONT"]["ix"]["y1"] and s["FRONT"]["ix"]["y2"]): #FRONT 
+        if (arrX[i]>=s["FRONT"]["ix"]["x1"] and arrX[i]<=s["FRONT"]["ix"]["x2"]) and (arrY[i]>=s["FRONT"]["ix"]["y1"] and arrY[i]<=s["FRONT"]["ix"]["y2"]): #FRONT 
             face = "FRONT"
             sizeL1 =  data_ptr[i].size 
             for j in range(n_fingers):
                 if(j!=i):
-                    if (arrX[j]>=s["FRONT"]["pa"]["x1"] and s["FRONT"]["pa"]["x2"]) and (s["FRONT"]["pa"]["y1"] and s["FRONT"]["pa"]["y2"]): #FRONTPASS 
+                    if (arrX[j]>=s["FRONT"]["pa"]["x1"] and arrX[j]<=s["FRONT"]["pa"]["x2"]) and (arrY[j]>=s["FRONT"]["pa"]["y1"] and arrY[j]<=s["FRONT"]["pa"]["y2"]): #FRONTPASS 
                         sizeL2 = data_ptr[j].size         
-                    if (arrX[j]>=s["FRONT"]["id"]["x1"] and s["FRONT"]["id"]["x2"]) and (s["FRONT"]["id"]["y1"] and s["FRONT"]["id"]["y2"]): #FRONTIDENTITY
+                    if (arrX[j]>=s["FRONT"]["id"]["x1"] and arrX[j]<=s["FRONT"]["id"]["x2"]) and (arrY[j]>=s["FRONT"]["id"]["y1"] and arrY[j]<=s["FRONT"]["id"]["y2"]): #FRONTIDENTITY
                         # if(data_ptr[j].size >=SOMETHING and data_ptr[j].size <=SOMETHING):
                         moduleL1 = "slider" 
                         moduleL2 = "slider"
 
-        if (arrX[i]>=s["BACK"]["ix"]["x1"] and arrX[i]<=s["BACK"]["ix"]["x2"]) and (arrY[i]>=s["BACK"]["ix"]["y1"] and s["BACK"]["ix"]["y2"]): #BACK 
+        if (arrX[i]>=s["BACK"]["ix"]["x1"] and arrX[i]<=s["BACK"]["ix"]["x2"]) and (arrY[i]>=s["BACK"]["ix"]["y1"] and arrY[i]<=s["BACK"]["ix"]["y2"]): #BACK 
             face = "BACK"
             sizeL1 =  data_ptr[i].size 
             for j in range(n_fingers):
                 if(j!=i):
-                    if (arrX[j]>=s["BACK"]["pa"]["x1"] and s["BACK"]["pa"]["x2"]) and (s["BACK"]["pa"]["y1"] and s["BACK"]["pa"]["y2"]): #BACKPASS 
+                    if (arrX[j]>=s["BACK"]["pa"]["x1"] and arrX[j]<=s["BACK"]["pa"]["x2"]) and (arrY[j]>=s["BACK"]["pa"]["y1"] and arrY[j]<=s["BACK"]["pa"]["y2"]): #BACKPASS 
                         sizeL2 = data_ptr[j].size         
-                    if (arrX[j]>=s["BACK"]["id"]["x1"] and s["BACK"]["id"]["x2"]) and (s["BACK"]["id"]["y1"] and s["BACK"]["id"]["y2"]): #BACKIDENTITY
+                    if (arrX[j]>=s["BACK"]["id"]["x1"] and arrX[j]<=s["BACK"]["id"]["x2"]) and (arrY[j]>=s["BACK"]["id"]["y1"] and arrY[j]<=s["BACK"]["id"]["y2"]): #BACKIDENTITY
                         # if(data_ptr[j].size >=SOMETHING and data_ptr[j].size <=SOMETHING):
                         moduleL1 = "slider" 
                         moduleL2 = "slider"
 
-        if (arrX[i]>=s["LEFT"]["ix"]["x1"] and arrX[i]<=s["LEFT"]["ix"]["x2"]) and (arrY[i]>=s["LEFT"]["ix"]["y1"] and s["LEFT"]["ix"]["y2"]): #LEFT 
+        if (arrX[i]>=s["LEFT"]["ix"]["x1"] and arrX[i]<=s["LEFT"]["ix"]["x2"]) and (arrY[i]>=s["LEFT"]["ix"]["y1"] and arrY[i]<=s["LEFT"]["ix"]["y2"]): #LEFT 
             face = "LEFT"
             sizeL1 =  data_ptr[i].size 
             for j in range(n_fingers):
                 if(j!=i):
-                    if (arrX[j]>=s["LEFT"]["pa"]["x1"] and s["LEFT"]["pa"]["x2"]) and (s["LEFT"]["pa"]["y1"] and s["LEFT"]["pa"]["y2"]): #LEFTPASS 
+                    if (arrX[j]>=s["LEFT"]["pa"]["x1"] and arrX[j]<=s["LEFT"]["pa"]["x2"]) and (arrY[j]>=s["LEFT"]["pa"]["y1"] and arrY[j]<=s["LEFT"]["pa"]["y2"]): #LEFTPASS 
                         sizeL2 = data_ptr[j].size         
-                    if (arrX[j]>=s["LEFT"]["id"]["x1"] and s["LEFT"]["id"]["x2"]) and (s["LEFT"]["id"]["y1"] and s["LEFT"]["id"]["y2"]): #LEFTIDENTITY
+                    if (arrX[j]>=s["LEFT"]["id"]["x1"] and arrX[j]<=s["LEFT"]["id"]["x2"]) and (arrY[j]>=s["LEFT"]["id"]["y1"] and arrY[j]<=s["LEFT"]["id"]["y2"]): #LEFTIDENTITY
                         # if(data_ptr[j].size >=SOMETHING and data_ptr[j].size <=SOMETHING):
                         moduleL1 = "slider" 
                         moduleL2 = "slider"
 
-        if (arrX[i]>=s["RIGHT"]["ix"]["x1"] and arrX[i]<=s["RIGHT"]["ix"]["x2"]) and (arrY[i]>=s["RIGHT"]["ix"]["y1"] and s["RIGHT"]["ix"]["y2"]): #RIGHT 
+        if (arrX[i]>=s["RIGHT"]["ix"]["x1"] and arrX[i]<=s["RIGHT"]["ix"]["x2"]) and (arrY[i]>=s["RIGHT"]["ix"]["y1"] and arrY[i]<=s["RIGHT"]["ix"]["y2"]): #RIGHT 
             face = "RIGHT"
             sizeL1 =  data_ptr[i].size 
             for j in range(n_fingers):
                 if(j!=i):
-                    if (arrX[j]>=s["RIGHT"]["pa"]["x1"] and s["RIGHT"]["pa"]["x2"]) and (s["RIGHT"]["pa"]["y1"] and s["RIGHT"]["pa"]["y2"]): #RIGHTPASS 
+                    if (arrX[j]>=s["RIGHT"]["pa"]["x1"] and arrX[j]<=s["RIGHT"]["pa"]["x2"]) and (arrY[j]>=s["RIGHT"]["pa"]["y1"] and arrY[j]<=s["RIGHT"]["pa"]["y2"]): #RIGHTPASS 
                         sizeL2 = data_ptr[j].size         
-                    if (arrX[j]>=s["RIGHT"]["id"]["x1"] and s["RIGHT"]["id"]["x2"]) and (s["RIGHT"]["id"]["y1"] and s["RIGHT"]["id"]["y2"]): #RIGHTIDENTITY
+                    if (arrX[j]>=s["RIGHT"]["id"]["x1"] and arrX[j]<=s["RIGHT"]["id"]["x2"]) and (arrY[j]>=s["RIGHT"]["id"]["y1"] and arrY[j]<=s["RIGHT"]["id"]["y2"]): #RIGHTIDENTITY
                         # if(data_ptr[j].size >=SOMETHING and data_ptr[j].size <=SOMETHING):
                         moduleL1 = "slider" 
                         moduleL2 = "slider"
@@ -233,10 +233,9 @@ for i in range(num_devices):
     MTRegisterContactFrameCallback(device, my_callback)
     MTDeviceStart(device, 0)
 
+# Keep the process alive without spinning a CPU core at 100%
 while threading.active_count():
-    # time.sleep(1)
-    # time.sleep(0.125)
-    pass
+    time.sleep(1)
 
 
 
